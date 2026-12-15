@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"content="width=device-width,initial-scale=1.0">
+        <title>Cancer Risk Level Prediction</title>
+        <link rel="stylesheet"href="style.css">
+
+    </head>
+    <body>
+         <header class="navbar">
+        <div class="logo">
+            <span class="logo-icon">✚</span>
+            <span>Health<span class="highlight">Predict</span></span>
+        </div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#predict">Prediction</a>
+            <a href="#about">About</a>
+        </nav>
+         </header>
+        <main>
+            <section class="hero"id="home">
+                <div class="hero-content">
+                    <p class="subtitle">MACHINE LEARNING (ML) POWERED</p>
+                    <h1>
+                        Understand Your
+                        <span class="highlight">Cancer Risk Factors</span>
+                    </h1>
+                    <p class="description">
+                        Explore how different lifestyle and environmental
+                        facotrs influence the risk classification 
+                        by my machine learning model 
+                    </p>
+                    <a href="#predict"class="primary-button">
+                        Start Prediction ->
+                    </a>
+                </div>
+                <div class="hero-card">
+                    <div class="medical-icon">✚</div>
+                    <h3>AI Risk Classification</h3>
+                    <p>Powered by a Random Forest machine learning model
+
+                    </p>
+                    <div class="status">
+                        <span class="status-dot"></span>
+                        Prediction API integration
+                    </div>
+                </div>
+            </section>
+            <section class="prediction-setion" id="predict">
+                <div class="section-heading">
+                    <p class="subtitle">PREDICTION SYSTEM</p>
+                    <h2>Enter Your Risk Factors</h2>
+                    <p>
+                        Complete thr fields below to generate a model
+                        prediction
+                    </p>
+                </div>
+                <form id="prediction-form">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="Age">Age</label>
+                            <input type="number"id="Age"min="25"max="90"required>
+
+                        </div>
+                        <div class="form-group">
+                            <label for="Smoking">Smoking(0-10)
+
+                            </label>
+                            <input type="number"id="Smoking" min="0" max="10" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="Alcohol_Use">Alcohol Use(0-10)</label>
+                            <input type="number"id="Alcohol_Use"min="0"max="10"required>
+                        </div>
+                        <div class="form-page">
+                            <label for="Obesity">Obesity(0-10)</label>
+                            <input type="number"id="Obesity" min="0"max="10"required>
+                        </div>
+                        <div class="form-group">
+                            <label for="Diet_Red_Meat">Red Meat Diet(0-10)</label>
+                            <input type="number"id="Diet_Red_Meat" min="0" max="10"requre>
+                            
+                        </div>
+                        <div class="form-group">
+                            <label for="Diet_Salted_Processed">Salted/Processed Food(0-10)</label>
+                            <input type="number"id="Diet_Salted_Processed" min="0" max="10" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="Fruit_Veg_Intake">Fruit and Vegetable Intake(0-10)</label>
+                            <input type="number" id="Fruit_Veg_Intake" min="0" max="10" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="Air_Pollution">Air Pollution(0-10)</label>
+                            <input type="number" id="Air_Polution" min="0" max="10" required>
+                        </div>
+                    </div>
+                    <button type="submit" id="predict-button">
+                        Generate Prediction -->
+                    </button>
+                </form>
+                <div id="result-section" class="result-section hidden">
+                    <h2>Prediction Results</h2>
+                    <div class="result-card">
+                        <p> Predicted Risk Classification</p>
+                        <h1 id="risk-result">--</h1>
+                    </div>
+                    <h3>Class Probabilities</h3>
+                    <div id="probability-results"></div>
+                </div>
+                <p id="error-message" class="error-message"></p>
+            </section>
+            <section class="about-section" id="about">
+                <h2>About This Project</h2>
+                <p>
+                    This project demonstrate how machine learning can classify
+                    patterns in cancer-related risk factor 
+                </p>
+                <p class="disclaimer">
+                    Disclaimer: This is an educational machine learning
+                    its predictions are not medical diagnoses,clinical risk assessment, or medical advice
+                </p>
+            </section>
+        </main> 
+        <footer>
+            <p> HealthPredict | Machine Learning Project</p>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>

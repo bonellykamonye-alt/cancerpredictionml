@@ -1,0 +1,30 @@
+{
+  "version": "v1",
+  "features": [
+    "Age",
+    "Smoking",
+    "Alcohol_Use",
+    "Obesity",
+    "Diet_Red_Meat",
+    "Diet_Salted_Processed",
+    "Fruit_Veg_Intake",
+    "Air_Pollution"
+  ],
+  "classes": [
+    "High",
+    "Low",
+    "Medium"
+  ],
+  "sklearn_version": "1.9.1",
+  "trained_on": "2026-12-10",
+  "best_params": {
+    "rf__n_estimators": 300,
+    "rf__min_samples_split": 2,
+    "rf__min_samples_leaf": 3,
+    "rf__max_features": "sqrt",
+    "rf__max_depth": 10
+  },
+  "cv_f1_macro": 0.6756180912071769,
+  "test_macro_f1": 0.6641760580617012,
+  "test_accuracy": 0.7875
+}
